@@ -1,0 +1,862 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ZAPLET | Freshness Delivered</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="app-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <a href="#home" class="brand">
+            <span class="brand-icon">Z</span>
+            <span>ZAPLET<span class="brand-dot">.</span></span>
+        </a>
+
+        <p class="sidebar-label">MENU</p>
+
+        <nav class="sidebar-nav">
+            <a href="#home" class="nav-link active">⌂ <span>Home</span></a>
+            <a href="#products" class="nav-link">▦ <span>Shop Groceries</span></a>
+            <a href="#smart-ration" class="nav-link">✳ <span>SmartRation AI</span><span class="new-tag">AI</span></a>
+            <a href="#gym-mode" class="nav-link">◈ <span>Gym Mode</span><span class="new-tag">NEW</span></a>
+            <a href="#orders" class="nav-link">▤ <span>My Orders</span></a>
+            <a href="#footer" class="nav-link">♡ <span>Favourites</span></a>
+        </nav>
+
+        <p class="sidebar-label">PREFERENCES</p>
+
+        <nav class="sidebar-nav">
+            <a href="#footer" class="nav-link">⚙ <span>Settings</span></a>
+            <a href="#footer" class="nav-link">? <span>Help &amp; Support</span></a>
+        </nav>
+
+        <div class="sidebar-promo">
+            <span class="promo-sparkle">✦</span>
+            <h3>Fresh picks, happy living.</h3>
+            <p>Your daily essentials, all in one place.</p>
+            <a href="#products">Explore now →</a>
+        </div>
+
+        
+<div class="sidebar-bottom">
+    <div class="avatar">G</div>
+
+    <div>
+        <strong class="user-name">Guest User</strong>
+        <small>Welcome to Zaplet</small>
+    </div>
+
+    <button
+        type="button"
+        id="logout-button"
+        class="logout-button"
+        hidden
+    >
+        Logout
+    </button>
+</div>
+
+
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content" id="home">
+
+        <!-- TOPBAR -->
+        <header class="topbar">
+
+            <div class="delivery-location">
+                <span class="location-icon">⌖</span>
+                <div>
+                    <small>DELIVERING TO</small>
+                    <strong>Your Location <span>⌄</span></strong>
+                </div>
+            </div>
+
+            <label class="search-box">
+                <span>⌕</span>
+                <input
+                    type="text"
+                    id="search-input"
+                    placeholder="Search for fruits, vegetables, milk..."
+                >
+                <kbd>SEARCH</kbd>
+            </label>
+
+            <button
+                type="button"
+                class="profile-button"
+                id="profile-button"
+                aria-label="Open login"
+            >
+                G
+            </button>
+
+        </header>
+
+        <!-- HERO -->
+        <section class="hero-section">
+
+            <div class="hero-content">
+
+                <span class="hero-tag">✦ YOUR DAILY GROCERY PARTNER</span>
+
+                <h1>
+                    Freshness at your<br>
+                    doorstep<span>.</span>
+                </h1>
+
+                <p>
+                    Good food, great prices, and everything you need
+                    for a happier everyday.
+                </p>
+
+                <a href="#products" class="hero-button">
+                    Shop groceries <span>→</span>
+                </a>
+
+                <div class="hero-trust">
+                    <span>✓ Fresh products</span>
+                    <span>✓ Easy shopping</span>
+                </div>
+
+            </div>
+
+            <div class="hero-art">
+                <div class="hero-circle"></div>
+                <div class="hero-emoji">🥑</div>
+                <span class="floating-fruit fruit-one">🍊</span>
+                <span class="floating-fruit fruit-two">🥦</span>
+                <span class="floating-fruit fruit-three">🍓</span>
+                <div class="fresh-sticker">FRESH<br>EVERY DAY</div>
+            </div>
+
+            <div class="hero-decoration">Z</div>
+
+        </section>
+
+        <!-- BENEFITS -->
+        <section class="benefit-strip">
+
+            <div class="benefit">
+                <span>🥬</span>
+                <div>
+                    <strong>Fresh Quality</strong>
+                    <small>Carefully selected</small>
+                </div>
+            </div>
+
+            <div class="benefit">
+                <span>🛍️</span>
+                <div>
+                    <strong>Easy Shopping</strong>
+                    <small>Simple and quick</small>
+                </div>
+            </div>
+
+            <div class="benefit">
+                <span>💚</span>
+                <div>
+                    <strong>Great Value</strong>
+                    <small>Everyday essentials</small>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- CATEGORIES -->
+        <section class="content-section" id="categories">
+
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">EXPLORE THE AISLES</span>
+                    <h2>Shop by category</h2>
+                </div>
+
+                <a href="#products" class="text-link">
+                    View all products →
+                </a>
+            </div>
+
+            <div class="category-grid">
+
+                <button type="button" class="category-card selected" data-category="all">
+                    <span class="category-emoji">🛒</span>
+                    <strong>All Items</strong>
+                    <small>Everything</small>
+                </button>
+
+                <button type="button" class="category-card" data-category="Vegetables">
+                    <span class="category-emoji">🥦</span>
+                    <strong>Vegetables</strong>
+                    <small>Farm fresh</small>
+                </button>
+
+                <button type="button" class="category-card" data-category="Fruits">
+                    <span class="category-emoji">🍎</span>
+                    <strong>Fruits</strong>
+                    <small>Nature's treats</small>
+                </button>
+
+                <button type="button" class="category-card" data-category="Dairy">
+                    <span class="category-emoji">🥛</span>
+                    <strong>Dairy</strong>
+                    <small>Daily goodness</small>
+                </button>
+
+                <button type="button" class="category-card" data-category="Bakery">
+                    <span class="category-emoji">🍞</span>
+                    <strong>Bakery</strong>
+                    <small>Baked fresh</small>
+                </button>
+
+                <button type="button" class="category-card" data-category="Snacks">
+                    <span class="category-emoji">🍿</span>
+                    <strong>Snacks</strong>
+                    <small>Little treats</small>
+                </button>
+
+                <button type="button" class="category-card" data-category="Grains">
+                    <span class="category-emoji">🌾</span>
+                    <strong>Grains</strong>
+                    <small>Daily staples</small>
+                </button>
+
+                <button type="button" class="category-card" data-category="Pulses">
+                    <span class="category-emoji">🫘</span>
+                    <strong>Pulses</strong>
+                    <small>Kitchen essentials</small>
+                </button>
+
+                <button type="button" class="category-card" data-category="Oils">
+                    <span class="category-emoji">🫒</span>
+                    <strong>Oils</strong>
+                    <small>Cooking essentials</small>
+                </button>
+
+                <button type="button" class="category-card" data-category="Spices">
+                    <span class="category-emoji">🌶️</span>
+                    <strong>Spices</strong>
+                    <small>Indian flavours</small>
+                </button>
+
+                <button type="button" class="category-card" data-category="Beverages">
+                    <span class="category-emoji">🧃</span>
+                    <strong>Beverages</strong>
+                    <small>Refreshing choices</small>
+                </button>
+
+                <button type="button" class="category-card" data-category="Personal Care">
+                    <span class="category-emoji">🧴</span>
+                    <strong>Personal Care</strong>
+                    <small>Everyday care</small>
+                </button>
+
+                <button type="button" class="category-card" data-category="Household Essentials">
+                    <span class="category-emoji">🧹</span>
+                    <strong>Household</strong>
+                    <small>Home essentials</small>
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- PRODUCTS -->
+        <section class="content-section" id="products">
+
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">HANDPICKED FOR YOU</span>
+                    <h2>Popular products</h2>
+                </div>
+
+                <span class="product-count" id="product-count">
+                    Loading products...
+                </span>
+            </div>
+
+            <div class="product-grid" id="product-grid">
+                <p>Loading products from ZAPLET catalogue...</p>
+            </div>
+
+            <p id="no-products" class="no-products" hidden>
+                No matching products found. Try another search.
+            </p>
+
+        </section>
+
+        <!-- SMART RATION -->
+        <section class="planner-section ration-section" id="smart-ration">
+
+            <div class="planner-banner">
+
+                <div class="planner-copy">
+                    <span class="ai-label">✦ SMART SHOPPING ASSISTANT</span>
+
+                    <h2>Meet SmartRation AI<span>.</span></h2>
+
+                    <p>
+                        Enter your own monthly grocery list and budget.
+                        Review the plan before anything reaches your cart.
+                    </p>
+                </div>
+
+                <div class="planner-art">🧺<span>₹</span></div>
+
+            </div>
+
+            <div class="planner-card">
+
+                <div class="planner-heading">
+                    <span class="eyebrow">YOUR MONTH, YOUR LIST</span>
+                    <h3>Build your monthly grocery plan</h3>
+                    <p>Add each product and the quantity you need.</p>
+                </div>
+
+                <form id="ration-form" class="planner-form" novalidate>
+
+                    <div class="field-block">
+                        <label for="ration-budget">Monthly budget (₹)</label>
+
+                        <input
+                            type="number"
+                            id="ration-budget"
+                            min="1"
+                            step="0.01"
+                            placeholder="Example: 5000"
+                            required
+                        >
+                    </div>
+
+                    <div class="list-heading">
+                        <div>
+                            <h4>Your grocery list</h4>
+                            <p>Choose products from the ZAPLET catalogue.</p>
+                        </div>
+
+                        <button
+                            type="button"
+                            class="outline-button add-row-button"
+                            data-list="ration-item-list"
+                        >
+                            ＋ Add another item
+                        </button>
+                    </div>
+
+                    <div id="ration-item-list" class="dynamic-item-list">
+
+                        <div class="dynamic-item-row">
+
+                            <input
+                                class="planner-product"
+                                type="text"
+                                placeholder="Product name (e.g. Fresh Apples)"
+                                aria-label="Product name"
+                                required
+                            >
+
+                            <input
+                                class="planner-quantity"
+                                type="number"
+                                min="1"
+                                step="1"
+                                placeholder="Qty"
+                                aria-label="Quantity"
+                                required
+                            >
+
+                            <button
+                                type="button"
+                                class="remove-row-button"
+                                aria-label="Remove item"
+                                disabled
+                            >×</button>
+
+                        </div>
+
+                    </div>
+
+                    <button type="submit" class="smart-button">
+                        Build my budget plan →
+                    </button>
+
+                </form>
+
+                <div
+                    id="ration-results"
+                    class="planner-results"
+                    hidden
+                    aria-live="polite"
+                ></div>
+
+            </div>
+
+        </section>
+
+        <!-- GYM MODE -->
+        <section class="planner-section gym-section" id="gym-mode">
+
+            <div class="planner-banner gym-banner">
+
+                <div class="planner-copy">
+                    <span class="ai-label">✦ FITNESS GROCERY PLANNER</span>
+
+                    <h2>Fuel your routine with Gym Mode<span>.</span></h2>
+
+                    <p>
+                        Plan groceries around your preferences,
+                        everyday nutrition and monthly budget.
+                    </p>
+                </div>
+
+                <div class="planner-art gym-art">💪<span>🥗</span></div>
+
+            </div>
+
+            <div class="planner-card">
+
+                <div class="planner-heading">
+                    <span class="eyebrow">YOUR FITNESS GROCERY LIST</span>
+                    <h3>Create your Gym Mode plan</h3>
+                    <p>Choose your preferences and enter the foods you want to buy.</p>
+                </div>
+
+                <form id="gym-form" class="planner-form" novalidate>
+
+                    <div class="form-grid">
+
+                        <div class="field-block">
+                            <label for="gym-budget">Monthly grocery budget (₹)</label>
+                            <input
+                                type="number"
+                                id="gym-budget"
+                                min="1"
+                                step="0.01"
+                                placeholder="Example: 4000"
+                                required
+                            >
+                        </div>
+
+                        <div class="field-block">
+                            <label for="gym-goal">Your general goal</label>
+                            <select id="gym-goal" required>
+                                <option value="">Choose a goal</option>
+                                <option>General fitness</option>
+                                <option>Strength and performance</option>
+                                <option>Everyday energy</option>
+                                <option>Balanced nutrition</option>
+                            </select>
+                        </div>
+
+                        <div class="field-block">
+                            <label for="gym-food-preference">Food preference</label>
+                            <select id="gym-food-preference" required>
+                                <option value="">Choose preference</option>
+                                <option>Vegetarian</option>
+                                <option>Eggetarian</option>
+                                <option>Includes meat/fish</option>
+                                <option>No preference</option>
+                            </select>
+                        </div>
+
+                        <div class="field-block">
+                            <label for="gym-focus">Nutrition focus</label>
+                            <select id="gym-focus">
+                                <option>Balanced mix</option>
+                                <option>Protein-containing foods</option>
+                                <option>Carbohydrate-rich foods</option>
+                                <option>Healthy fats and variety</option>
+                            </select>
+                        </div>
+
+                    </div>
+
+                    <div class="info-note">
+                        Gym Mode is a general grocery planner, not a medical
+                        or diet prescription. Nutrition details will be shown
+                        only when verified product data is connected.
+                    </div>
+
+                    <div class="list-heading">
+
+                        <div>
+                            <h4>Your fitness grocery list</h4>
+                            <p>Enter products and quantities you want included.</p>
+                        </div>
+
+                        <button
+                            type="button"
+                            class="outline-button add-row-button"
+                            data-list="gym-item-list"
+                        >
+                            ＋ Add another item
+                        </button>
+
+                    </div>
+
+                    <div id="gym-item-list" class="dynamic-item-list">
+
+                        <div class="dynamic-item-row">
+
+                            <input
+                                class="planner-product"
+                                type="text"
+                                placeholder="Product name (e.g. Fresh Milk)"
+                                aria-label="Product name"
+                                required
+                            >
+
+                            <input
+                                class="planner-quantity"
+                                type="number"
+                                min="1"
+                                step="1"
+                                placeholder="Qty"
+                                aria-label="Quantity"
+                                required
+                            >
+
+                            <button
+                                type="button"
+                                class="remove-row-button"
+                                aria-label="Remove item"
+                                disabled
+                            >×</button>
+
+                        </div>
+
+                    </div>
+
+                    <button type="submit" class="smart-button">
+                        Build my fitness grocery plan →
+                    </button>
+
+                </form>
+
+                <div
+                    id="gym-results"
+                    class="planner-results"
+                    hidden
+                    aria-live="polite"
+                ></div>
+
+                <!-- AUTOMATIC GYM MODE -->
+                <div class="automatic-gym-planner">
+
+                    <div class="automatic-gym-heading">
+                        <span class="eyebrow">SMART CATALOGUE SUGGESTIONS</span>
+
+                        <h3>Automatic Grocery Suggestions</h3>
+
+                        <p>
+                            Get grocery ideas based on your selected preferences
+                            and budget. Review every suggestion before adding it
+                            to your cart.
+                        </p>
+                    </div>
+
+                    <div class="automatic-gym-note">
+                        Your existing budget, goal, food preference and
+                        nutrition focus will be used for these suggestions.
+                    </div>
+
+                    <button
+                        type="button"
+                        id="generate-auto-gym-button"
+                        class="smart-button"
+                    >
+                        ✦ Generate automatic suggestions →
+                    </button>
+
+                    <div
+                        id="gym-auto-results"
+                        class="planner-results"
+                        hidden
+                        aria-live="polite"
+                    ></div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ORDERS -->
+        <section class="content-section orders-section" id="orders">
+
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">YOUR SHOPPING ACTIVITY</span>
+                    <h2>My orders</h2>
+                </div>
+            </div>
+
+            <div class="orders-placeholder">
+                <span>📦</span>
+
+                <div>
+                    <strong>Your orders will appear here</strong>
+                    <p>
+                        Once you place an order, you can check its demo
+                        delivery status here.
+                    </p>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="footer" id="footer">
+
+            <div class="footer-brand">
+                <a href="#home" class="brand">
+                    <span class="brand-icon">Z</span>
+                    <span>ZAPLET<span class="brand-dot">.</span></span>
+                </a>
+
+                <p>
+                    Freshness at your doorstep.
+                    Making everyday grocery shopping simpler.
+                </p>
+            </div>
+
+            <div class="footer-links">
+                <strong>Explore</strong>
+                <a href="#home">Home</a>
+                <a href="#products">Shop groceries</a>
+                <a href="#smart-ration">SmartRation AI</a>
+                <a href="#gym-mode">Gym Mode</a>
+            </div>
+
+            <div class="footer-links">
+                <strong>Help</strong>
+                <a href="#orders">My orders</a>
+                <a href="#footer">Contact us</a>
+                <a href="#footer">About ZAPLET</a>
+            </div>
+
+            <div class="footer-bottom">
+                © 2026 ZAPLET. Fresh choices, happy days.
+            </div>
+
+        </footer>
+
+    </main>
+
+</div>
+
+<!-- FLOATING CART -->
+<button
+    type="button"
+    class="floating-cart"
+    onclick="openCart()"
+    aria-label="Open shopping cart"
+>
+    🛒
+    <span>Cart</span>
+    <b id="cart-count">0</b>
+    <strong id="cart-total">₹0</strong>
+</button>
+
+<div
+    class="cart-overlay"
+    id="cart-overlay"
+    onclick="closeCart()"
+></div>
+
+<!-- CART PANEL -->
+<aside class="cart-panel" id="cart-panel">
+
+    <div class="cart-header">
+        <div>
+            <span class="eyebrow">YOUR SELECTION</span>
+            <h2>Your Cart 🛒</h2>
+        </div>
+
+        <button
+            type="button"
+            class="cart-close"
+            onclick="closeCart()"
+            aria-label="Close cart"
+        >×</button>
+    </div>
+
+    <div id="cart-items" class="cart-items">
+        Your cart is empty!
+    </div>
+
+    <div class="cart-footer">
+
+        <div class="cart-total-row">
+            <span>Total amount</span>
+            <strong id="panel-total">₹0</strong>
+        </div>
+
+        <button
+            type="button"
+            class="checkout-button"
+            id="checkout-button"
+        >
+            Proceed to Checkout →
+        </button>
+
+        <small>Demo checkout. No real payment will be made.</small>
+
+    </div>
+
+</aside>
+
+<!-- TOAST -->
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<!-- LOGIN AND SIGNUP -->
+<div class="auth-overlay" id="auth-overlay">
+
+    <div class="auth-modal">
+
+        <button
+            type="button"
+            class="auth-close"
+            id="auth-close"
+            aria-label="Close login"
+        >&times;</button>
+
+        <div class="auth-brand">
+            <span class="brand-icon">Z</span>
+            <strong>ZAPLET<span class="brand-dot">.</span></strong>
+        </div>
+
+        <h2 id="auth-title">Welcome Back!</h2>
+
+        <p id="auth-subtitle">Login to continue shopping.</p>
+
+        <div class="auth-tabs">
+
+            <button
+                type="button"
+                class="auth-tab active"
+                id="login-tab"
+            >
+                Login
+            </button>
+
+            <button
+                type="button"
+                class="auth-tab"
+                id="signup-tab"
+            >
+                Sign Up
+            </button>
+
+        </div>
+
+        <!-- LOGIN FORM -->
+        <form id="login-form">
+
+            <div class="auth-field">
+                <label for="login-email">Email Address</label>
+
+                <input
+                    type="email"
+                    id="login-email"
+                    placeholder="Enter your email"
+                    required
+                >
+            </div>
+
+            <div class="auth-field">
+                <label for="login-password">Password</label>
+
+                <input
+                    type="password"
+                    id="login-password"
+                    placeholder="Enter your password"
+                    required
+                >
+            </div>
+
+            <button type="submit" class="auth-submit">
+                Login →
+            </button>
+
+        </form>
+
+        <!-- SIGNUP FORM -->
+        <form id="signup-form" hidden>
+
+            <div class="auth-field">
+                <label for="signup-name">Full Name</label>
+
+                <input
+                    type="text"
+                    id="signup-name"
+                    maxlength="100"
+                    placeholder="Enter your name"
+                    required
+                >
+            </div>
+
+            <div class="auth-field">
+                <label for="signup-email">Email Address</label>
+
+                <input
+                    type="email"
+                    id="signup-email"
+                    placeholder="Enter your email"
+                    required
+                >
+            </div>
+
+            <div class="auth-field">
+                <label for="signup-password">Password</label>
+
+                <input
+                    type="password"
+                    id="signup-password"
+                    minlength="8"
+                    placeholder="Minimum 8 characters"
+                    required
+                >
+            </div>
+
+            <button type="submit" class="auth-submit">
+                Create Account →
+            </button>
+
+        </form>
+
+        <p
+            id="auth-message"
+            class="auth-message"
+            role="status"
+        ></p>
+
+        <small class="auth-footer">
+            Freshness at your doorstep 💚
+        </small>
+
+    </div>
+
+</div>
+
+<!-- JAVASCRIPT -->
+<script src="script.js"></script>
+
+</body>
+</html>
